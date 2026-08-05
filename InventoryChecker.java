@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-/* Definiendo el scanner */
+/* Definiendo el scaer */
 public class InventoryChecker {
     public static void main(String[] args) {
         Scanner lector = new Scanner(System.in);
