@@ -18,7 +18,8 @@ public class InventoryChecker {
         while (Producto_total > 0) {
             System.out.print("Ingrese cantidad por vender: ");
             int vendido = lector.nextInt();
-
+            
+         /* lleganndo al 20 */
             if (vendido > Producto_total) {
                 System.out.println("No hay suficiente inventario para vender esa cantidad.");
             } else {
@@ -27,7 +28,7 @@ public class InventoryChecker {
                 if (Producto_total < cantidad_total * 0.20) {
                     System.out.println("Debe reabastecerse de este producto pronto - le queda menos del 20%!");
                 }
-
+                /* cuando llega a 0 */
                 if (Producto_total == 0) {
                     System.out.println("Inventario llegó a 0 unidades, ya no puede vender mas!");
                 }
